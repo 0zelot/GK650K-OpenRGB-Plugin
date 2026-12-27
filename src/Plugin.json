@@ -1,0 +1,8 @@
+{
+    "Id": "io.github.0zelot.gk650k",
+    "Name": "SPC Gear GK650K",
+    "Description": "Adds support for the SPC Gear GK650K keyboard",
+    "VersionStr": "1.0.0",
+    "Url": "https://github.com/0zelot/GK650K-OpenRGB-Plugin",
+    "OpenRGBPluginAPIVersion": 5
+}

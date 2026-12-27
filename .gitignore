@@ -1,0 +1,31 @@
+# Build output (the finished DLL goes to GitHub Releases, not here)
+build*/
+debug/
+release/
+Makefile*
+.qmake.stash
+moc_*
+*_resource.rc
+*.dll
+*.exp
+*.lib
+*.obj
+*.pdb
+*.res
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.pro.user*
+
+# Logs, USB captures and crash dumps (may contain private data)
+*.log
+*.pcap
+*.pcapng
+*.dmp
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
